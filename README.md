@@ -334,6 +334,16 @@ The roadmap includes implemented software and outstanding protocol, integration
 and hardware work. Each issue records its remaining acceptance; promote physical
 support only with hardware evidence.
 
+## Support RideSync
+
+[Buy me a coffee on Ko-fi](https://ko-fi.com/llazzaro) to help with firmware
+development, camera compatibility research, hardware testing and documentation.
+RideSync is experimental; support helps development and does not promise
+compatibility with a particular camera or ESP32 board.
+
+You can also help by reporting reproducible issues, contributing code or sharing
+hardware test results. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Development
 
 ```sh
