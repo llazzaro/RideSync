@@ -1,11 +1,18 @@
-# Single-X5 serial milestone (#3)
+# Insta360 X5 Bluetooth remote with ESP32
 
-The production CE80 peripheral backend, captured-display adapter and one-attempt
-camera manager are composed in `x5_serial_milestone`. This is an Experimental
-single-X5 route for the captured firmware/settings profile. Other models,
-GPS forwarding, mixed roles and local telemetry are separate issue scope.
-The default image does not activate this route. Compilation and synthetic tests
-do not qualify an installed camera; the final observed check belongs to #46.
+Use the `x5_serial_milestone` PlatformIO environment to build and bench-test
+RideSync's experimental ESP32 Bluetooth remote for one Insta360 X5. The serial
+interface lets you connect to the camera, start and stop video recording, and
+query recording state using the captured CE80 firmware and settings profile.
+This route is opt-in and covers the single-camera scope of
+[#3](https://github.com/llazzaro/RideSync/issues/3).
+
+An isolated ESP32 diagnostic observed
+[three remote start/stop cycles and a reconnect](hardware-results/2026-10-09-x5-pairing.md#three-remote-recording-cycles--owner-confirmed)
+on owner-reported X5 firmware **1.11.10**. Final on-camera verification of the
+composed serial image is tracked in [#46](https://github.com/llazzaro/RideSync/issues/46).
+For multiple cameras, a handlebar button and local GPS logging to microSD, use
+the [combined camera and GPS bench setup](bench_test_version.md).
 
 ## Private commissioning
 

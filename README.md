@@ -1,12 +1,24 @@
-# RideSync
+# RideSync — ESP32 motorcycle camera remote and GPS ride logger
 
-An ESP32 motorcycle camera remote and ride logger for **Insta360 X5, GO 3S,
-ONE RS, GoPro HERO12 Black, and DJI Osmo**, targeting the **LILYGO TTGO T-A7670E R2
-with A7670E built-in GPS**. One handlebar button is intended to wake/reconnect
-supported cameras and start recording, then stop recording on the next press.
-RideSync will also save timestamped GPS, acceleration, and estimated lean/pitch
-data to microSD. Motion measurements require an additional IMU; camera wake and
-telemetry forwarding depend on each model's verified capabilities.
+RideSync is an open-source Bluetooth remote for action cameras and a GPS data
+logger for motorcycles. The firmware targets the **LILYGO TTGO T-A7670E R2**
+and uses its built-in GNSS receiver to log timestamped GPS data to microSD.
+The handlebar button is designed to start recording on one press and stop on
+the next. An optional IMU adds experimental motion logging.
+
+An isolated ESP32 bench test observed three remote start/stop cycles on the
+**Insta360 X5**. The firmware also has experimental adapters for **Insta360 GO
+3S, Insta360 ONE RS, GoPro HERO12 Black, and DJI Osmo**. See the
+[camera compatibility and test results](#current-status) for observed capabilities
+by model. The combined firmware still needs physical qualification.
+
+- [Insta360 X5 Bluetooth remote setup](docs/x5_serial_milestone.md) for the
+  single-camera ESP32 bench workflow.
+- [Handlebar button wiring](#board-pinout) and the
+  [camera and GPS bench setup](docs/bench_test_version.md) for the combined firmware.
+- [GPS data logging to microSD](docs/log_format.md#gps-csv-version-1-and-storage-ownership)
+  and [GPS ride export to GPX](docs/ride_log_export.md#implemented-cli-usage--october-13-2026)
+  for working with recorded ride data.
 
 ## Board pinout
 
