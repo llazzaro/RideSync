@@ -1,5 +1,7 @@
 # RideSync — ESP32 motorcycle camera remote and GPS ride logger
 
+[Project website](https://llazzaro.github.io/RideSync/)
+
 RideSync is an open-source Bluetooth remote for action cameras and a GPS data
 logger for motorcycles. The firmware targets the **LILYGO TTGO T-A7670E R2**
 and uses its built-in GNSS receiver to log timestamped GPS data to microSD.

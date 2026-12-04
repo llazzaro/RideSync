@@ -1,0 +1,45 @@
+:root {
+  color-scheme: light;
+  --page: #f3f5ef;
+  --ink: #1b2b30;
+  --muted: #42575f;
+  --accent: #145761;
+  --line: #a7b6b5;
+  font: 100%/1.6 system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--page);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--accent); text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: .14em; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+p { max-width: 62ch; margin: 0 0 1rem; }
+h1, h2 { margin: 0; line-height: 1.06; letter-spacing: -.04em; }
+h1 { max-width: 14ch; font-size: clamp(2.6rem, 5.2vw, 4.65rem); }
+h2 { font-size: clamp(1.7rem, 3.2vw, 2.45rem); }
+
+.wrap { width: min(100% - 2.5rem, 72rem); margin-inline: auto; }
+.masthead, nav { display: flex; flex-wrap: wrap; align-items: baseline; gap: .75rem 1.4rem; }
+.masthead { justify-content: space-between; padding-block: 1.15rem; border-bottom: 1px solid var(--line); }
+.wordmark { color: var(--ink); font-size: 1.35rem; font-weight: 800; text-decoration: none; }
+
+.hero { display: grid; grid-template-columns: 1fr 1.08fr; align-items: center; gap: 2rem; padding-block: clamp(2.75rem, 7vw, 6rem); }
+.hero p { margin-block: 1.4rem; font-size: 1.12rem; }
+.button { display: inline-block; padding: .65rem 1rem; color: white; background: var(--accent); border-radius: .25rem; font-weight: 700; }
+figure { margin: 0; padding: .85rem; border: 1px solid var(--line); background: white; }
+figure > a, img { display: block; }
+img { width: 100%; height: auto; }
+figcaption { padding: .65rem .15rem 0; color: var(--muted); font-size: .88rem; }
+
+.band { display: grid; grid-template-columns: 1fr 2fr; gap: 1.4rem 2rem; padding-block: 2.25rem; border-top: 1px solid var(--line); }
+.guides { list-style: none; margin: 0; padding: 0; }
+.guides li + li { margin-top: 1.1rem; }
+.guides a { font-weight: 700; }
+.guides p { margin: .15rem 0 0; color: var(--muted); }
+.footer { padding-block: 1.15rem 2rem; border-top: 1px solid var(--line); }
+
+@media (max-width: 48rem) {
+  .hero, .band { grid-template-columns: 1fr; }
+}

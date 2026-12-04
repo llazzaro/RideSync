@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RideSync | ESP32 Motorcycle Camera Remote and GPS Logger</title>
+  <meta name="description" content="Build an ESP32 Bluetooth remote for the Insta360 X5 and a motorcycle GPS logger. Find RideSync wiring, bench results, camera status, and setup guides.">
+  <link rel="canonical" href="https://llazzaro.github.io/RideSync/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="RideSync | ESP32 Motorcycle Camera Remote and GPS Logger">
+  <meta property="og:description" content="Open-source firmware for action camera control from the handlebars and GPS ride logging to microSD.">
+  <meta property="og:url" content="https://llazzaro.github.io/RideSync/">
+  <meta property="og:image" content="https://llazzaro.github.io/RideSync/images/t-a7670e-recording-button.png">
+  <meta property="og:image:alt" content="Annotated LILYGO T-A7670E pinout with proposed handlebar button connections.">
+  <link rel="stylesheet" href="ridesync.css">
+</head>
+<body>
+  <header class="wrap masthead">
+    <a class="wordmark" href="./">RideSync</a>
+    <nav aria-label="Main">
+      <a href="#bench-status">Bench status</a>
+      <a href="#guides">Guides</a>
+      <a href="https://github.com/llazzaro/RideSync">GitHub</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title">ESP32 motorcycle camera remote and GPS logger</h1>
+        <p>RideSync is open-source firmware for controlling action cameras from the handlebars and logging GPS data to microSD on a LILYGO T-A7670E R2.</p>
+        <a class="button" href="https://github.com/llazzaro/RideSync/blob/main/docs/x5_serial_milestone.md">Insta360 X5 remote setup</a>
+      </div>
+      <figure>
+        <a href="images/t-a7670e-recording-button.png">
+          <img src="images/t-a7670e-recording-button.png" width="1774" height="887" alt="LILYGO T-A7670E pinout showing proposed GPIO32 and ground wiring for the recording button and a separate unassigned Mark button.">
+        </a>
+        <figcaption>Proposed handlebar button wiring. Verify the fitted board and pin conflicts before enabling the inputs. Based on the <a href="https://wiki.lilygo.cc/products/t-sim-series/t-a7670/">LILYGO board pinout</a>.</figcaption>
+      </figure>
+    </section>
+
+    <section class="band" id="bench-status">
+      <h2>Camera bench status</h2>
+      <div>
+        <p>An isolated ESP32 Bluetooth test observed three remote start/stop cycles and a reconnect on the <strong>Insta360 X5</strong> with owner-reported firmware <strong>1.11.10</strong>. The combined firmware still needs physical qualification.</p>
+        <p>RideSync also has experimental adapters for Insta360 GO 3S and ONE RS, GoPro HERO12 Black, and DJI Osmo.</p>
+        <a href="https://github.com/llazzaro/RideSync#current-status">See model-by-model camera results</a>
+      </div>
+    </section>
+
+    <section class="band" id="guides">
+      <h2>Build and test</h2>
+      <ul class="guides">
+        <li><a href="https://github.com/llazzaro/RideSync#board-pinout">Handlebar button wiring</a><p>Review the proposed pins and separate recording and bookmark controls.</p></li>
+        <li><a href="https://github.com/llazzaro/RideSync/blob/main/docs/bench_test_version.md">Camera and GPS bench setup</a><p>Configure the experimental firmware for camera control and local GPS logging to microSD.</p></li>
+        <li><a href="https://github.com/llazzaro/RideSync/blob/main/docs/ride_log_export.md#implemented-cli-usage--october-13-2026">Export a GPS ride log to GPX</a><p>Convert validated GPS rows from a recorded CSV into a GPX track.</p></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap footer"><a href="https://github.com/llazzaro/RideSync">RideSync source on GitHub</a></footer>
+</body>
+</html>
